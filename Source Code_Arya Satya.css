@@ -1,0 +1,256 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #1b2a3a;
+    line-height: 1.6;
+    background: linear-gradient(to bottom, #d1e6ff, #ffffff);
+    background-attachment: fixed;
+}
+
+h1 {
+    font-size: 40px;
+    color: #1e5aa8;
+    margin-bottom: 15px;
+}
+
+h2 {
+    font-size: 26px;
+    color: #1e5aa8;
+    margin-bottom: 10px;
+}
+
+h3 {
+    font-size: 18px;
+    color: #3b82d6;
+    margin-bottom: 8px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+i {
+    margin-right: 8px;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    border-bottom: 3px solid #1e5aa8;
+
+    position: sticky;
+    top: 0;
+    background-color: #ffffff;
+    z-index: 1000;
+
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #1e5aa8;
+}
+
+.logo span {
+    color: #3b82d6;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: #1e5aa8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Isi halaman */
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+section {
+    padding: 40px 0;
+    border-top: 1px solid #cfe0f3;
+
+    scroll-margin-top: 90px;
+}
+
+/* Hero */
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: center;
+    border-top: none;
+}
+
+.hero img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.hero figcaption {
+    font-size: 14px;
+    margin-top: 8px;
+    color: #1e5aa8;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #1e5aa8;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background-color: #3b82d6;
+}
+
+/* Tabel */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid #cfe0f3;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #1e5aa8;
+    color: white;
+}
+
+/* List */
+.list-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+ol,
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+.no-bullet {
+    list-style: none;
+    padding-left: 0;
+}
+
+.fa-check {
+    color: green;
+}
+
+.fa-xmark {
+    color: red;
+}
+
+/* Link */
+a {
+    color: #1e5aa8;
+}
+
+/* Rekomendasi */
+.cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+.card {
+    border: 1px solid #cfe0f3;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+/* Form */
+form {
+    max-width: 500px;
+    margin: 20px auto 0;
+    background-color: #e8f1fb;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+#pesan {
+    text-align: center;
+}
+
+form div {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cfe0f3;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button {
+    background-color: #1e5aa8;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #3b82d6;
+}
+
+/* Footer */
+footer {
+    background-color: #1e5aa8;
+    color: white;
+    padding: 30px 40px;
+}
+
+footer h2 {
+    color: white;
+}
+
+footer a {
+    color: white;
+    margin-right: 15px;
+}
+

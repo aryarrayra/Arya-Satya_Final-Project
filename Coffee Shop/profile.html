@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil — Kala.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <nav class="navbar container">
+            <a href="index.html" class="logo">Kala.</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#menu">Menu</a></li>
+                <li><a href="profile.html" class="active">Profil</a></li>
+                <li>
+                    <button id="themeToggle" class="icon-btn" aria-label="Ganti tema">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+                </li>
+            </ul>
+            <button id="hamburger" class="hamburger" aria-label="Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <h1>Tentang Kala.</h1>
+            <p>Cerita kami, tim kami, dan tempat untuk menghubungi kami.</p>
+        </section>
+
+        <section class="section container">
+            <h2>Cerita Kami</h2>
+            <p class="muted-text">Kala. dimulai tahun 2026 dari sebuah kedai kecil di Jakarta. Berawal dari kecintaan
+                pada kopi, kami ingin menghadirkan secangkir kopi berkualitas dengan harga yang ramah. Kini
+                kami melayani ratusan pelanggan setiap minggu.</p>
+        </section>
+
+        <section class="section container">
+            <h2>Tim Kami</h2>
+            <div class="team-grid">
+                <article class="team-card">
+                    <div class="team-avatar">R</div>
+                    <h3>Ray</h3>
+                    <p>Founder & Head Barista</p>
+                </article>
+                <article class="team-card">
+                    <div class="team-avatar">S</div>
+                    <h3>Sinta</h3>
+                    <p>Pastry Chef</p>
+                </article>
+                <article class="team-card">
+                    <div class="team-avatar">D</div>
+                    <h3>Dimas</h3>
+                    <p>Barista</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>Hubungi Kami</h2>
+                    <p><i class="fa-solid fa-location-dot"></i> Jl. Merdeka No. 17, Bandung</p>
+                    <p><i class="fa-solid fa-phone"></i> 0812-3456-7890</p>
+                    <p><i class="fa-solid fa-envelope"></i> hello@kala.id</p>
+                    <h3>Jam Buka</h3>
+                    <p>Senin – Jumat: 08.00 – 22.00</p>
+                    <p>Sabtu – Minggu: 09.00 – 23.00</p>
+                </div>
+
+                <form id="contactForm" class="contact-form" novalidate>
+                    <h2>Kirim Pesan</h2>
+                    <div class="form-group">
+                        <label for="name">Nama</label>
+                        <input type="text" id="name" placeholder="Nama kamu">
+                        <small class="error-msg" data-for="name"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="email@contoh.com">
+                        <small class="error-msg" data-for="email"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Pesan</label>
+                        <textarea id="message" rows="4" placeholder="Tulis pesanmu..."></textarea>
+                        <small class="error-msg" data-for="message"></small>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">
+                        <i class="fa-solid fa-paper-plane"></i> Kirim
+                    </button>
+                    <p id="formSuccess" class="form-success"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>Kala.</h3>
+                <p>Jl. Merdeka No. 17, Bandung</p>
+            </div>
+            <div>
+                <h4>Navigasi</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#menu">Menu</a></li>
+                    <li><a href="profile.html">Profil</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Sosial Media</h4>
+                <ul>
+                    <li><a href="#"><i class="fa-brands fa-instagram"></i> Instagram</a></li>
+                    <li><a href="#"><i class="fa-brands fa-tiktok"></i> TikTok</a></li>
+                    <li><a href="#"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="copyright">© 2026 Kala. — Final Project Web Basic</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
